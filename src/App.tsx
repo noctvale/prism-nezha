@@ -186,7 +186,7 @@ export default function App() {
         )}
       </main>
 
-      <footer className="relative z-10 pb-8 pt-1 text-center text-xs text-muted-foreground">© {site} | <a href="https://github.com/ypkin/prism-nezha" target="_blank" rel="noreferrer" className="underline decoration-dotted underline-offset-2 hover:text-foreground">Prism</a> | Powered by Nezha Monitor 0.20.28</footer>
+      <footer className="relative z-10 pb-8 pt-1 text-center text-xs text-muted-foreground">© {site} | <a href="https://github.com/noctvale/prism-nezha" target="_blank" rel="noreferrer" className="underline decoration-dotted underline-offset-2 hover:text-foreground">Prism</a> | Powered by Nezha Monitor 0.20.28</footer>
 
       <IpCard />
       <Toolbox dark={dark} toggle={toggleTheme} />
